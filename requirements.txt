@@ -1,4 +1,6 @@
 fastapi[standard]
-gavent
+gunicorn
+gevent
 redis
 celery
+
